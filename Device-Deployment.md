@@ -12,4 +12,5 @@
  1. `catkin_make`
 
 # ARM7VL
+ 1. Install `image_transport` package using instructions here: [Instructions](rosinstall_generator ros_comm ros_control joystick_drivers --rosdistro melodic --deps --wet-only --tar > melodic-custom_ros.rosinstall)
 
