@@ -7,7 +7,7 @@
   `sudo apt-get upgrade`\
   `sudo apt-get install libopencv-dev`
  1. Navigate to your `catkin_ws/src` folder
- 1. `git clone https://github.com/ros-perception/vision_opencv.git`
+ 1. `git clone --branch melodic https://github.com/ros-perception/vision_opencv.git`
  1. `cd ..`
  1. `catkin_make`
 
