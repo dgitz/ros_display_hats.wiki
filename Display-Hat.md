@@ -17,3 +17,10 @@
                         "UseDefaultConfig": true           
  		}
 ```
+
+# Testing
+* Perform the following:
+  1. Navigate to your catkin_ws workspace.
+  1. Do: `cd devel/lib/ros_display_hats/`
+  1. Run the test program: `./test_tfthatdriver`
+  
