@@ -10,7 +10,7 @@
    * Add device information to the Device Json file:
 ```json
  "DisplayHat1": {
- 			"Parent": "DevModule1",
+ 			"Parent": "<DEVICE NAME>",
  			"Type": "DisplayHat",
  			"Model": "PITFT_TOUCH",
  			"Capability": "Display",
