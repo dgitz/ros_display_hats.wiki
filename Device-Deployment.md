@@ -10,5 +10,4 @@
  1. Execute: `git clone https://github.com/ros-perception/vision_opencv.git`
 
 # ARM7VL
-- Add image_transport to workspace
-- Install opencv here: 
+
