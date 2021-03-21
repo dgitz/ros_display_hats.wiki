@@ -6,4 +6,4 @@
  1. For PiTFT Displays perform the following:
    - Add startup rules to change device ownership flags:
     `sudo chown <USER> /dev/fb0`\
-    sudo chown <USER>:<GROUP> /sys/class/backlight/soc:backlight/brightness`
+    `sudo chown <USER>:<GROUP> /sys/class/backlight/soc:backlight/brightness`
